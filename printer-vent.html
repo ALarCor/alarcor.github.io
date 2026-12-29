@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printer fume vent | Alberto Lara Cornejo</title>
+<meta name="description" content="A 3D printer vent that goes out a half inch window crack for about $24.">
+<meta name="theme-color" content="#2B2A28">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B2A28'/%3E%3Cpath d='M9 23 16 8l7 15M11.5 18h9' fill='none' stroke='%23FFE27A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="name" href="./">Alberto Lara Cornejo</a>
+    <nav class="menu" aria-label="Site menu">
+      <span>About</span>
+      <span>CV</span>
+      <a href="./#projects">Projects</a>
+      <a href="press.html">Press</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap build">
+  <p class="back"><a href="./#projects">Back to all projects</a></p>
+  <h1 class="label hand">Printer fume vent</h1>
+
+  <div class="polaroid big">
+    <video src="vent-nozzle.mp4" poster="vent-nozzle.jpg" width="640" height="480" controls muted loop playsinline preload="none" aria-label="Timelapse of the flat window nozzle printing"></video>
+    <p class="cap hand">the window nozzle printing, press play</p>
+  </div>
+
+  <ul class="facts">
+    <li><b>About $24</b> in parts</li>
+    <li><b>Half inch</b> window gap</li>
+    <li><b>No drilling</b></li>
+    <li><b>8 ft</b> of hose</li>
+  </ul>
+
+  <section class="paper">
+    <h2 class="hand">What it is</h2>
+    <p class="last">I print with ASA, which gives off fumes, so I needed a way to get them out of the room. This vent takes the air from the back of the printer and pushes it out of a half inch crack in a sliding window. The window still closes on it and nothing is permanent, so you can take it out whenever you want.</p>
+  </section>
+
+  <section class="paper">
+    <h2 class="hand">What's in it</h2>
+    <ul>
+      <li><b>The adapter.</b> It goes over the exhaust on the back of my Qidi Q2. I used <a href="https://www.printables.com/model/1504523" rel="noopener">this one from Printables</a>.</li>
+      <li><b>The hose.</b> 4 inch flexible hose, 8 feet long. $8.99.</li>
+      <li><b>The fan box.</b> Printed, with a slim 120 mm computer fan that snaps in without any tools. I already had the fan.</li>
+      <li><b>The window nozzle.</b> Also printed. It's 12 mm thick and 200 mm tall, and it comes off so that you can make a different one for another window.</li>
+      <li><b>The fan controller.</b> It runs off of a USB phone charger. $14.99.</li>
+    </ul>
+  </section>
+
+  <div class="photos">
+    <figure class="polaroid wide"><video src="vent-collar.mp4" poster="vent-collar.jpg" width="640" height="480" controls muted loop playsinline preload="none" aria-label="Timelapse of the hose collar and the exhaust adapter printing"></video><figcaption class="cap hand">the hose collar and the adapter</figcaption></figure>
+  </div>
+
+  <div class="polaroid model">
+    <model-viewer src="window-vent.glb" alt="3D model of the window nozzle, the fan box and the hose collar pulled apart" camera-controls auto-rotate touch-action="pan-y" loading="lazy" shadow-intensity="1" camera-orbit="40deg 70deg 95%" style="background: #DDE4DC"><img slot="poster" src="window-vent.jpg" width="960" height="640" alt="3D model of the window nozzle, the fan box and the hose collar pulled apart"></model-viewer>
+    <p class="cap hand">the vent pulled apart, drag to look around</p>
+  </div>
+
+  <section class="paper">
+    <h2 class="hand">What I learned</h2>
+    <ul>
+      <li><b>Check your printer's own fan first.</b> Mine has an exhaust fan that was off by default for ASA, and the vent barely did anything until I turned it on. I run it at 50% while it prints and 100% after, and the inside still stays at 55 C.</li>
+      <li><b>Hold up the hose.</b> The weight of it kept pulling the adapter off until I propped it up.</li>
+      <li><b>Seal the rest of the gap.</b> I used cardboard for the crack above the vent.</li>
+      <li><b>Test it with a strip of tissue.</b> Hold it by the outlet and you can see if air is really coming out.</li>
+      <li><b>Print it a little bigger.</b> ASA shrinks, so I scaled my parts up by 0.5% to get them to fit.</li>
+    </ul>
+  </section>
+</main>
+<script type="module" src="model-viewer.min.js"></script>
+
+<footer class="foot">Free how-tos for anyone · 2026</footer>
+
+</body>
+</html>
