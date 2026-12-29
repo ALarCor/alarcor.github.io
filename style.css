@@ -105,6 +105,12 @@ body {
 .wall + .label { margin-top: 44px; }
 
 /* Project pages */
+.big > img { display: block; width: 100%; height: auto; }
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 26px; }
+.photos figure { margin: 0; }
+.photos .wide { grid-column: 1 / -1; }
+.photos img { display: block; width: 100%; height: auto; }
+.photos .cap { text-align: center; }
 .build { max-width: 760px; }
 .back { margin: 14px 0 0; font-size: 15px; }
 .back a, .paper a { color: #1F5F7D; }
