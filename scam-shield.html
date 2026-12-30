@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam Shield | Alberto Lara Cornejo</title>
+<meta name="description" content="My iPhone app that checks a screenshot of a text and tells you why it looks like a scam.">
+<meta name="theme-color" content="#2B2A28">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B2A28'/%3E%3Cpath d='M9 23 16 8l7 15M11.5 18h9' fill='none' stroke='%23FFE27A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="name" href="./">Alberto Lara Cornejo</a>
+    <nav class="menu" aria-label="Site menu">
+      <span>About</span>
+      <span>CV</span>
+      <a href="./#projects">Projects</a>
+      <a href="press.html">Press</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap build">
+  <p class="back"><a href="./#projects">Back to all projects</a></p>
+  <h1 class="label hand">Scam Shield</h1>
+
+  <div class="phones">
+    <img src="scam-screens.jpg" width="1440" height="898" alt="Three screens of the app: choosing a screenshot, a fake delivery text loaded into it, and a high risk result with the reasons why">
+  </div>
+
+  <ul class="facts">
+    <li><b>iPhone</b> app</li>
+    <li><b>25</b> warning signs</li>
+    <li><b>Nothing</b> leaves your phone</li>
+    <li><b>My senior project</b></li>
+  </ul>
+
+  <section class="paper">
+    <h2 class="hand">What it is</h2>
+    <p>You know those texts about a package you never ordered? This is an app that checks them for you. You give it a screenshot of the message, and it tells you how risky it looks and why.</p>
+    <p class="last">I wanted to make something for older people and anyone else that scammers go after. A lot of the time you don't need a yes or no answer, you need somebody to point at the message and tell you what's off about it.</p>
+  </section>
+
+  <section class="paper">
+    <h2 class="hand">How it works</h2>
+    <ol>
+      <li><b>Pick a screenshot.</b> The phone reads the words out of the picture by itself.</li>
+      <li><b>Add what you know.</b> You say if you know the sender, and if you were expecting the message.</li>
+      <li><b>It looks for warning signs.</b> There are 25 of them, like a strange link, somebody rushing you, or being asked to pay with gift cards.</li>
+      <li><b>You get an answer.</b> It says low, medium or high risk, what kind of scam it looks like, every reason it got flagged and what to do next.</li>
+    </ol>
+    <p class="last">All of it happens on your phone, so nobody else gets to read your messages (me included).</p>
+  </section>
+
+  <section class="paper">
+    <h2 class="hand">Does it work?</h2>
+    <p>It flagged 9 out of 9 real scam screenshots that I tried. For 6 of them it also got the risk level and the type of scam right.</p>
+    <p>Then I ran it on 5,574 real text messages and it did pretty badly. It only caught 24% of the spam, and it was flagging normal texts too. It turns out that it was finding "pin" inside of "helping" and "ssa" inside of "message", so it thought that people were asking for PINs and Social Security numbers.</p>
+    <p class="last">After I fixed that, it caught about 53% on messages it had never seen before, and it only got a normal text wrong 0.7% of the time. That's still about half of the spam getting through, so there's more to do.</p>
+  </section>
+
+  <section class="paper">
+    <h2 class="hand">Where it's at</h2>
+    <p>The app runs and it has 46 tests that check it every time I change something. It's not on the App Store yet.</p>
+    <p class="warn"><b>It can still miss things.</b> If a message wants money or a code from you, call the company with the number on their real website, even if the app says it's fine.</p>
+  </section>
+</main>
+
+<footer class="foot">Free how-tos for anyone · 2026</footer>
+
+</body>
+</html>
