@@ -7,7 +7,7 @@
 <meta name="description" content="A key hanger shaped like a Miata where each key pops up its own headlight.">
 <meta name="theme-color" content="#2B2A28">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B2A28'/%3E%3Cpath d='M9 23 16 8l7 15M11.5 18h9' fill='none' stroke='%23FFE27A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -15,10 +15,9 @@
   <div class="wrap bar">
     <a class="name" href="./">Alberto Lara Cornejo</a>
     <nav class="menu" aria-label="Site menu">
-      <span>About</span>
-      <span>CV</span>
+      <a href="about.html">About</a>
+      <a href="cv.html">CV</a>
       <a href="./#projects">Projects</a>
-      <a href="press.html">Press</a>
     </nav>
   </div>
 </header>
@@ -54,9 +53,9 @@
     </ol>
   </section>
 
-  <div class="photos">
-    <figure class="polaroid wide"><img src="key-hanger-top.jpg" width="640" height="380" loading="lazy" alt="Diagram of the key hanger from above with a separate lever for each headlight"><figcaption class="cap hand">from above, one lever for each light</figcaption></figure>
-    <figure class="polaroid wide"><img src="key-hanger-side.jpg" width="615" height="510" loading="lazy" alt="Diagram of the key hanger from the side, where the hook tips a lever that lifts the headlight"><figcaption class="cap hand">from the side, the key pulls the hook down</figcaption></figure>
+  <div class="polaroid model">
+    <model-viewer src="key-hanger.glb" alt="3D model of the key hanger with a see through body, so the two levers show inside" camera-controls auto-rotate touch-action="pan-y" loading="lazy" shadow-intensity="1" camera-orbit="22deg 60deg 82%" style="background: #E6DED2"><img slot="poster" src="key-hanger-inside.jpg" width="960" height="640" alt="3D model of the key hanger with a see through body, so the two levers show inside"></model-viewer>
+    <p class="cap hand">what's inside, drag to look around</p>
   </div>
 
   <section class="paper">
@@ -68,11 +67,32 @@
   </section>
 
   <section class="paper">
-    <h2 class="hand">Want one?</h2>
-    <p>The body is LoricGarde's design and it's for personal use only, so I can't post the files for my version. You can still get the original for free though, and it's a great print.</p>
-    <p class="last"><a class="button" href="https://makerworld.com/en/models/707377" target="_blank" rel="noopener">Get the original</a></p>
+    <h2 class="hand">Print it yourself</h2>
+    <p class="files"><a class="button" href="key-hanger-files.zip" download>Download the files</a></p>
+    <p>LoricGarde said it's okay to share my version, so here it is with all of the parts. It's still his design that I started from, so go give <a href="https://makerworld.com/en/models/707377" target="_blank" rel="noopener">the original</a> a like.</p>
+    <ul>
+      <li><b>Body.</b> Open this one in Bambu Studio, Orca Slicer or QIDI Studio, as the slicer cuts the two new holes for the hooks. The supports are already painted on, and you just have to pick your own printer.</li>
+      <li><b>Lights and levers.</b> 100% infill with supports from the build plate only. The weight is what closes the lights.</li>
+      <li><b>Hooks and pins.</b> 100% infill, and print a couple of extra pins since they're tiny.</li>
+    </ul>
+    <p class="next">I used ASA with 0.2 mm layers.</p>
+  </section>
+
+  <section class="paper">
+    <h2 class="hand">Put it together</h2>
+    <ol>
+      <li>Glue the lenses in the lights.</li>
+      <li>Push each light down into its hole until it clicks. It should flip up and fall shut by itself, so sand the sides of the hole a little if it sticks.</li>
+      <li>Put the levers in from the back, with the heavy block down and toward the front.</li>
+      <li>Push each hook up through its slot, between the two rails on the lever.</li>
+      <li>Lift the light with your finger, hold the hook up and slide the pin through it with the flat side up.</li>
+      <li>Glue on the turn signals and the grille.</li>
+      <li>Screw the plate to the wall with 3 screws and slide the hanger down onto it.</li>
+    </ol>
+    <p class="last">It's made for house and car keys, so don't hang anything heavy on it.</p>
   </section>
 </main>
+<script type="module" src="model-viewer.min.js"></script>
 
 <footer class="foot">Free how-tos for anyone · 2026</footer>
 
